@@ -38,4 +38,4 @@ It started as a personal app and is published as is, without warranty or guarant
 - Scanning needs Google Play services (ML Kit is not open source). OCR recognises the Latin alphabet only.
 - "Redact" really removes the covered text: redacted pages become a 200 dpi image.
 - Written with the help of AI coding assistants (Claude and Qwen Code) and verified with automated tests on the
-  computer and on a real phone. Issues and suggestions are welcome, with no obligation to reply.
+  computer and on a real phone. Feel free to fork it and change it; GitHub Issues are turned off.

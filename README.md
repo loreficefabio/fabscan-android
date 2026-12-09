@@ -63,4 +63,4 @@ Nata come app personale, è pubblicata così com'è, senza garanzie: nessun supp
 
 ## Sviluppo
 Scritta con l'aiuto di assistenti di programmazione basati su IA (Claude e Qwen Code) e verificata con test
-automatici sul computer e su un telefono reale. Segnalazioni e proposte sono benvenute, senza obbligo di risposta.
+automatici sul computer e su un telefono reale. Chi vuole può farne una copia (fork) e modificarla liberamente; le segnalazioni su GitHub (Issues) sono disattivate.
