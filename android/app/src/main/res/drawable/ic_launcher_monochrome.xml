@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icona a tema (Android 13+): sagoma della pila di fogli con scintilla. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="56" android:pivotY="54">
+        <path android:fillColor="#99FFFFFF" android:pathData="M37,36h26a7,7 0,0 1,7 7v34a7,7 0,0 1,-7 7h-26a7,7 0,0 1,-7 -7v-34a7,7 0,0 1,7 -7z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M43,30h26a7,7 0,0 1,7 7v34a7,7 0,0 1,-7 7h-26a7,7 0,0 1,-7 -7v-34a7,7 0,0 1,7 -7z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M80,22l3.2,8.8L92,34l-8.8,3.2L80,46l-3.2,-8.8L68,34l8.8,-3.2z"/>
+    </group>
+</vector>
