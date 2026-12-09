@@ -2,6 +2,8 @@
 
 [English version](README.en.md)
 
+**Scarica l'APK:** [ultima versione](https://github.com/loreficefabio/fabscan/releases/latest) (Android 10 o successivo; va consentita l'installazione da fonti sconosciute).
+
 App Android open source per scansionare documenti e lavorare sui PDF, tutto offline sul telefono
 (nessun permesso internet: lo controlla `android\verifica.ps1`).
 Licenza MIT (vedi `LICENSE`); librerie di terzi in `NOTICE.md`. Interfaccia in italiano.

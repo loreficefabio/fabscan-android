@@ -2,6 +2,8 @@
 
 [Versione italiana](README.md)
 
+**Download the APK:** [latest release](https://github.com/loreficefabio/fabscan/releases/latest) (Android 10 or later; allow installation from unknown sources).
+
 An open-source Android app to scan documents and work on PDFs, fully offline on the phone: it has **no Internet
 permission** (checked by `android/verifica.ps1`). Released under the MIT License (see
 `LICENSE`); third-party libraries are listed in `NOTICE.md`. The user interface is in Italian only.
